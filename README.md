@@ -1,6 +1,6 @@
 # Linden Row — demo store
 
-A test storefront for showing the team, designed after premium fashion retailers: an editorial homepage, mega menu, search panel, product listings with filters and quick add, product pages with gallery, size guide and recommendations, favorites, a bag with a free-delivery bar and checkout, dark mode, and an admin page for managing products and photos.
+A test storefront for showing the team, designed after premium fashion retailers: an editorial homepage, mega menu, search panel, product listings with filters and quick add, product pages with gallery, size guide and recommendations, favorites, a bag with checkout, dark mode, and an admin page for managing products and photos.
 
 All products, prices and stock are sample data. The product pictures are simple drawings (placeholders), not brand imagery.
 
